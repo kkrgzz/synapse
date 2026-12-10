@@ -1,0 +1,18 @@
+
+# Synapse secrets
+.env
+.env.*
+!.env.example
+
+# Agent credentials
+.claude/
+.codex/
+.gemini/
+
+# Runtime data
+data/
+workspace/
+credentials/
+secrets/
+backups/
+*.log
